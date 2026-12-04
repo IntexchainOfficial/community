@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discussions / Tartışmalar
+    url: https://github.com/IntexchainOfficial/community/discussions
+    about: Ask a question or discuss a use case / Soru sorun veya kullanım senaryosu paylaşın
+  - name: Private security reporting / Özel güvenlik bildirimi
+    url: https://github.com/IntexchainOfficial/community/blob/main/SECURITY.md
+    about: Report security and privacy issues privately / Güvenlik ve gizlilik bulgularını özel olarak bildirin
